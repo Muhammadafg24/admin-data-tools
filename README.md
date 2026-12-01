@@ -16,4 +16,18 @@ Yang dibersihin:
 - Baris duplikat dihapus
 - Spasi berlebih di tiap sel dirapikan
 
+## 2. Data Validator (`data-validator/`)
+
+Cek file CSV data pelanggan sebelum dipakai: email/HP duplikat,
+format email & nomor HP salah, kolom wajib kosong, tanggal salah format.
+
+```bash
+python3 data-validator/validate.py data-validator/sample-data-kotor.csv
+```
+
+Hasilnya: `hasil-valid.csv` (baris valid saja, nomor HP disamakan ke `+62...`)
+dan `laporan-error.csv` (baris bermasalah + nomor baris + daftar errornya).
+Aturan validasinya bisa diubah di `data-validator/config.py`.
+Tes otomatis: `python3 data-validator/test_validator.py`
+
 Dibuat oleh Muhammad Aditiya Fieri Gunawan.
