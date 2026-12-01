@@ -1,0 +1,8 @@
+baris,error,nama,email,no_hp,tanggal_daftar,kota
+4,email: format email salah (andi.wijaya@),Andi Wijaya,andi.wijaya@,+628123456789,2026-01-07,Jakarta
+6,duplikat email=budi.santoso@gmail.com (sama dengan baris 2); duplikat no_hp=081234567890 (sama dengan baris 2),Budi Santoso,budi.santoso@gmail.com,+6281234567890,2026-01-08,Indramayu
+7,email: format email salah (rina.marlina@gmail),Rina Marlina,rina.marlina@gmail,+6281345678901,2026-01-09,Indramayu
+8,nama: wajib diisi,,agus.pratama@gmail.com,+6281456789012,2026-01-10,Bekasi
+9,duplikat email=agus.pratama@gmail.com (sama dengan baris 8); duplikat no_hp=081456789012 (sama dengan baris 8),Agus Pratama,agus.pratama@gmail.com,+6281456789012,2026-01-11,Bekasi
+10,"tanggal_daftar: format tanggal salah (32/13/2026), pakai YYYY-MM-DD atau DD/MM/YYYY",Joko Susilo,joko.susilo@gmail.com,+6281567890123,32/13/2026,Indramayu
+13,duplikat no_hp=081234567890 (sama dengan baris 2),Lilis Suryani,lilis.suryani@gmail.com,+6281234567890,2026-01-14,Indramayu
