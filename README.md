@@ -30,4 +30,26 @@ dan `laporan-error.csv` (baris bermasalah + nomor baris + daftar errornya).
 Aturan validasinya bisa diubah di `data-validator/config.py`.
 Tes otomatis: `python3 data-validator/test_validator.py`
 
+## 3. Invoice Generator (`invoice-generator/`)
+
+Bikin invoice lengkap buat usaha kecil / freelancer: item banyak,
+diskon, PPN 11%, nomor invoice otomatis, ekspor ke HTML (print/PDF)
+dan JSON.
+
+```bash
+python3 invoice-generator/cli.py invoice-generator/sample-data.json
+```
+
+Atau isi lewat tanya jawab di terminal:
+
+```bash
+python3 invoice-generator/cli.py --interaktif
+```
+
+Hasilnya: ringkasan di terminal + `invoice-<nomor>.html` (buka di
+browser buat print / simpan PDF) + `invoice-<nomor>.json`.
+Hitungannya: subtotal - diskon, baru PPN 11%, lalu total akhir.
+Tes otomatis: `python3 invoice-generator/test_invoice.py` (15 tes)
+
 Dibuat oleh Muhammad Aditiya Fieri Gunawan.
+
