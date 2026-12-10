@@ -1,6 +1,6 @@
 # Kalkulator Lembur & Gaji (`kalkulator-lembur-gaji/`)
 
-Halo, gua Aditiya. Tool ini gua bikin buat ngitung gaji bulanan karyawan lengkap dengan lembur, tunjangan, dan
+Halo, saya Aditiya. Tool ini saya bikin buat ngitung gaji bulanan karyawan lengkap dengan lembur, tunjangan, dan
 potongan — buat admin HRD / usaha kecil yang masih ngitung gaji
 pakai kalkulator HP satu-satu.
 
