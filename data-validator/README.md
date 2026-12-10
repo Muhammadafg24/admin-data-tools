@@ -1,6 +1,6 @@
 # Data Validator (`data-validator/`)
 
-Halo, gua Aditiya. Tool ini gua bikin buat ngecek file CSV data pelanggan sebelum dipakai: email/HP duplikat,
+Halo, saya Aditiya. Tool ini saya bikin buat ngecek file CSV data pelanggan sebelum dipakai: email/HP duplikat,
 format email & nomor HP salah, kolom wajib kosong, tanggal salah format.
 
 Tanpa install apa-apa, cuma Python 3 standar.
