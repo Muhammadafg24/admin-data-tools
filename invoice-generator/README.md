@@ -1,6 +1,6 @@
 # Invoice Generator (`invoice-generator/`)
 
-Bikin invoice lengkap buat usaha kecil / freelancer: item banyak,
+Halo, gua Aditiya. Tool ini gua bikin buat bikin invoice lengkap buat usaha kecil / freelancer: item banyak,
 diskon, PPN 11%, nomor invoice otomatis, lalu ekspor ke HTML yang
 bisa di-print (atau simpan jadi PDF) dan JSON.
 
