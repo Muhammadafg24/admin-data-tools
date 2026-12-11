@@ -2,7 +2,7 @@
 
 Halo, saya Aditiya. Repo ini isinya tools kecil buat kerjaan admin sama data, yang saya bikin rutin 2x seminggu. Bukan teori doang, semua bisa langsung jalan.
 
-Saya bikinnya pakai Python standar, nggak usah install apa-apa.
+Saya bikinnya pakai Python standar, nggak usah install apa-apa — kecuali Perapih Excel (no. 5) yang butuh library `openpyxl`.
 
 ## 1. CSV Cleaner (`csv-cleaner/`)
 
@@ -60,6 +60,18 @@ Aturannya saya ikutin Kepmenaker 102/2004: upah/jam = gaji pokok / 173, lembur h
 Hasilnya: rincian per karyawan + rekap bulanan + ekspor CSV.
 Bisa juga isi satu karyawan lewat tanya jawab: `--interaktif`.
 Tes otomatis: `python3 kalkulator-lembur-gaji/test_gaji.py` (18 tes)
+
+## 5. Perapih Excel Multi-Sheet (`perapih-excel/`)
+
+Saya bikin ini buat ngerapihin file Excel yang isinya berantakan, apalagi yang sheet-nya banyak: header jadi `snake_case`, spasi berlebih dirapikan, baris kosong sama duplikat dihapus, tanggal diseragamkan ke `YYYY-MM-DD`, header dibikin tebal + filter + freeze, terus ditambah sheet `Ringkasan` yang isinya jumlah baris sebelum/sesudah per sheet. File lama nggak diubah, hasil selalu file baru.
+
+```bash
+pip install openpyxl
+python3 perapih-excel/rapikan.py perapih-excel/contoh-data-kotor.xlsx
+```
+
+Hasil contoh: Pelanggan 6 baris -> 4 baris, Penjualan 5 baris -> 3 baris, Stok 4 baris -> 3 baris (masing-masing 1 duplikat dihapus, Pelanggan + Penjualan masing-masing 1 baris kosong dihapus).
+Tes otomatis: `python3 perapih-excel/test_excel_tidy.py` (9 tes)
 
 ---
 
