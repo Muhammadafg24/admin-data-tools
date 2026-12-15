@@ -2,7 +2,7 @@
 
 Halo, saya Aditiya. Repo ini isinya tools kecil buat kerjaan admin sama data, yang saya bikin rutin 2x seminggu. Bukan teori doang, semua bisa langsung jalan.
 
-Saya bikinnya pakai Python standar, nggak usah install apa-apa — kecuali Perapih Excel (no. 5) yang butuh library `openpyxl`.
+Saya bikinnya pakai Python standar, nggak usah install apa-apa — kecuali Perapih Excel (no. 5) sama Konverter Data (no. 6, khusus baca/tulis Excel-nya) yang butuh library `openpyxl`.
 
 ## 1. CSV Cleaner (`csv-cleaner/`)
 
@@ -72,6 +72,19 @@ python3 perapih-excel/rapikan.py perapih-excel/contoh-data-kotor.xlsx
 
 Hasil contoh: Pelanggan 6 baris -> 4 baris, Penjualan 5 baris -> 3 baris, Stok 4 baris -> 3 baris (masing-masing 1 duplikat dihapus, Pelanggan + Penjualan masing-masing 1 baris kosong dihapus).
 Tes otomatis: `python3 perapih-excel/test_excel_tidy.py` (9 tes)
+
+## 6. Konverter Data (`konverter-data/`)
+
+Saya bikin ini karena kerjaan admin sering bolak-balik format: data di Excel diminta jadi JSON buat web, atau sebaliknya. Inputnya bisa CSV, JSON, sama Excel (.xlsx); outputnya bisa CSV, JSON, Excel, tabel Markdown, sampai SQL INSERT buat database.
+
+```bash
+python3 konverter-data/cli.py convert konverter-data/sample-data.csv hasil.json
+python3 konverter-data/cli.py convert konverter-data/sample-data.json hasil.xlsx
+python3 konverter-data/cli.py info konverter-data/sample-data.csv
+```
+
+Yang saya perhatiin: pemisah CSV titik koma khas Excel Indonesia ditebak otomatis, angka kayak `1.500.000` jadi `1500000` dan `true` jadi boolean (tapi nomor HP `0812...` tetap string, nolnya nggak hilang), JSON bersarang diratakan jadi kolom kayak `kategori.nama`, dan Excel hasilnya headernya tebal + filter + freeze.
+Tes otomatis: `python3 konverter-data/test_converter.py` (23 tes)
 
 ---
 
