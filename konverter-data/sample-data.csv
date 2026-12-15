@@ -1,0 +1,5 @@
+nama;email;no_hp;kota;total_belanja;aktif
+Budi Santoso;budi@example.com;081234567890;Indramayu;1.500.000;true
+Sari Dewi;sari@example.com;082198765432;Cirebon;750000;true
+Andi Pratama;andi@example.com;085711223344;Bandung;2.250.500;false
+Rina Amelia;rina@example.com;089900112233;Jakarta;320000;true
