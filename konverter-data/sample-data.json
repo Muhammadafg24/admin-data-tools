@@ -1,0 +1,26 @@
+[
+  {
+    "produk": "Kopi Robusta 1kg",
+    "harga": 95000,
+    "stok": 40,
+    "kategori": {
+      "nama": "Minuman"
+    }
+  },
+  {
+    "produk": "Gula Aren 500g",
+    "harga": 28000,
+    "stok": 120,
+    "kategori": {
+      "nama": "Bahan Dapur"
+    }
+  },
+  {
+    "produk": "Beras Premium 5kg",
+    "harga": 72000,
+    "stok": 25,
+    "kategori": {
+      "nama": "Bahan Pokok"
+    }
+  }
+]
