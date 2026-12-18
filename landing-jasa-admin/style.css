@@ -1,0 +1,162 @@
+:root {
+  --teks: #1c2430;
+  --redup: #5b6675;
+  --aksen: #0f766e;
+  --aksen-gelap: #115e59;
+  --latar: #f7f8f7;
+  --kartu: #ffffff;
+  --garis: #dde3e0;
+  --error: #b3261e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--teks);
+  background: var(--latar);
+  line-height: 1.6;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.25rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--garis);
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; color: var(--teks); text-decoration: none; }
+.logo span { color: var(--aksen); }
+
+.nav nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.nav nav a { color: var(--teks); text-decoration: none; font-size: 0.95rem; }
+.nav nav a:hover { color: var(--aksen); }
+
+main { max-width: 980px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+section { padding: 2.75rem 0 0.5rem; }
+
+.hero { padding-top: 3.5rem; }
+.label { color: var(--aksen); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; }
+h1 { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.15; margin: 0.4rem 0 1rem; }
+h2 { font-size: 1.6rem; margin: 0 0 0.4rem; }
+.lead { font-size: 1.1rem; color: var(--redup); max-width: 42rem; }
+.sub { color: var(--redup); margin-top: 0; }
+
+.hero-aksi { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1.25rem 0; }
+.hero-poin { display: flex; flex-wrap: wrap; gap: 1.25rem; padding: 0; list-style: none; color: var(--redup); font-size: 0.95rem; }
+.hero-poin li::before { content: "✓ "; color: var(--aksen); font-weight: 700; }
+
+.tombol {
+  display: inline-block;
+  background: var(--aksen);
+  color: #fff;
+  border: 1px solid var(--aksen);
+  border-radius: 0.6rem;
+  padding: 0.7rem 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.tombol:hover { background: var(--aksen-gelap); }
+.tombol-garis { background: transparent; color: var(--aksen); }
+.tombol-garis:hover { background: #e6f2f0; }
+.tombol-kecil { padding: 0.4rem 0.9rem; font-size: 0.9rem; }
+.nav nav a.tombol { color: #fff; }
+
+.grid-kartu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.kartu {
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: 0.9rem;
+  padding: 1.2rem;
+}
+.kartu h3 { margin-top: 0; }
+.kartu p { color: var(--redup); }
+.harga-mulai { color: var(--aksen) !important; font-weight: 800; }
+.kartu button {
+  background: none;
+  border: 1px solid var(--aksen);
+  color: var(--aksen);
+  border-radius: 0.5rem;
+  padding: 0.45rem 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.kartu button:hover { background: #e6f2f0; }
+
+.catatan { color: var(--redup); font-size: 0.92rem; }
+
+.langkah { padding-left: 1.3rem; }
+.langkah li { margin-bottom: 0.7rem; }
+
+form {
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: 0.9rem;
+  padding: 1.4rem;
+  display: grid;
+  gap: 1rem;
+  max-width: 640px;
+}
+label { display: grid; gap: 0.35rem; font-weight: 600; }
+input, select, textarea {
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--garis);
+  border-radius: 0.55rem;
+  width: 100%;
+  background: #fff;
+  color: var(--teks);
+}
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid var(--aksen);
+  outline-offset: 1px;
+}
+
+.estimasi {
+  background: #e6f2f0;
+  border-radius: 0.7rem;
+  padding: 1rem 1.2rem;
+}
+.estimasi p { margin: 0.25rem 0; }
+.estimasi .total { font-size: 1.5rem; font-weight: 800; color: var(--aksen-gelap); }
+
+.daftar-error { color: var(--error); margin: 0; padding-left: 1.2rem; }
+.daftar-error:empty { display: none; }
+
+.hasil-pesan { max-width: 640px; margin-top: 1.5rem; }
+
+.faq { border-bottom: 1px solid var(--garis); }
+.faq-tanya {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  font: inherit;
+  font-weight: 700;
+  padding: 1rem 0;
+  cursor: pointer;
+  color: var(--teks);
+}
+.faq-jawab p { color: var(--redup); margin-top: 0; }
+
+footer {
+  border-top: 1px solid var(--garis);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  color: var(--redup);
+  font-size: 0.92rem;
+}
