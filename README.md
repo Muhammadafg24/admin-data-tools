@@ -86,6 +86,19 @@ python3 konverter-data/cli.py info konverter-data/sample-data.csv
 Yang saya perhatiin: pemisah CSV titik koma khas Excel Indonesia ditebak otomatis, angka kayak `1.500.000` jadi `1500000` dan `true` jadi boolean (tapi nomor HP `0812...` tetap string, nolnya nggak hilang), JSON bersarang diratakan jadi kolom kayak `kategori.nama`, dan Excel hasilnya headernya tebal + filter + freeze.
 Tes otomatis: `python3 konverter-data/test_converter.py` (23 tes)
 
+## 7. Landing Page Jasa Admin & Data (`landing-jasa-admin/`)
+
+Saya bikin halaman buat nawarin jasa admin dan olah data saya sendiri: ada section layanan, penjelasan cara saya ngitung harga, cara kerja, FAQ, sama form order yang estimasi harganya muncul langsung pas diisi. Jadi calon klien nggak perlu nunggu saya balas chat cuma buat tahu kisaran harga.
+
+```bash
+cd landing-jasa-admin
+python3 -m http.server 8000
+# buka http://localhost:8000
+```
+
+Harga dihitung terbuka: per 100 baris dengan harga minimum per layanan, diskon volume 5-20% buat 500 baris ke atas, pengali tenggat sampai +80% buat yang kilat. Formnya nggak ngirim data ke server, cuma nyusun pesan order yang bisa disalin ke WhatsApp/email.
+Tes otomatis: `node landing-jasa-admin/test_kalkulasi.js` (8 tes)
+
 ---
 
 Saya yang bikin semua ini: Muhammad Aditiya Fieri Gunawan.
