@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jasa Input & Olah Data — Muhammad Aditiya Fieri Gunawan</title>
+  <meta name="description" content="Jasa input data, merapikan Excel/CSV, validasi data, dan rekap laporan. Estimasi harga langsung di halaman ini.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#atas">Aditiya<span>Data</span></a>
+    <nav>
+      <a href="#layanan">Layanan</a>
+      <a href="#harga">Harga</a>
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#faq">FAQ</a>
+      <a class="tombol tombol-kecil" href="#order">Pesan Sekarang</a>
+    </nav>
+  </header>
+
+  <main id="atas">
+    <section class="hero">
+      <p class="label">Jasa admin &amp; olah data</p>
+      <h1>Data berantakan? Saya rapikan jadi siap pakai.</h1>
+      <p class="lead">
+        Saya Muhammad Aditiya Fieri Gunawan. Saya bantu input data, merapikan
+        Excel/CSV yang berantakan, mengecek data duplikat dan format salah,
+        sampai bikin rekap laporan bulanan. Hitung estimasi harganya langsung
+        di bawah, nggak perlu nunggu dibalas dulu.
+      </p>
+      <div class="hero-aksi">
+        <a class="tombol" href="#order">Hitung Estimasi &amp; Pesan</a>
+        <a class="tombol tombol-garis" href="#layanan">Lihat Layanan</a>
+      </div>
+      <ul class="hero-poin">
+        <li>Harga jelas dari awal</li>
+        <li>File asli tidak diubah, hasil file baru</li>
+        <li>Bisa revisi kalau ada yang kelewat</li>
+      </ul>
+    </section>
+
+    <section id="layanan">
+      <h2>Layanan saya</h2>
+      <p class="sub">Empat pekerjaan yang paling sering saya kerjakan. Klik salah satu, form order di bawah langsung keisi.</p>
+      <div class="grid-kartu">
+        <article class="kartu">
+          <h3>Input Data ke Excel / Sheets</h3>
+          <p>Data dari foto, PDF, atau catatan dipindah jadi tabel rapi: nama, nomor HP, alamat, stok, apa saja.</p>
+          <p class="harga-mulai">Mulai Rp50.000</p>
+          <button type="button" data-pilih-layanan="input-data">Pilih layanan ini</button>
+        </article>
+        <article class="kartu">
+          <h3>Merapikan Excel / CSV</h3>
+          <p>Header diseragamkan, spasi berlebih dibersihkan, baris kosong dan duplikat dihapus, tanggal disamakan formatnya.</p>
+          <p class="harga-mulai">Mulai Rp75.000</p>
+          <button type="button" data-pilih-layanan="rapikan-excel">Pilih layanan ini</button>
+        </article>
+        <article class="kartu">
+          <h3>Cek &amp; Validasi Data</h3>
+          <p>Email dan nomor HP duplikat ketahuan, format yang salah ditandai, kolom wajib yang kosong dilaporkan per baris.</p>
+          <p class="harga-mulai">Mulai Rp50.000</p>
+          <button type="button" data-pilih-layanan="validasi-data">Pilih layanan ini</button>
+        </article>
+        <article class="kartu">
+          <h3>Rekap &amp; Laporan Bulanan</h3>
+          <p>Penjualan, stok, atau absensi direkap per bulan lengkap dengan total dan ringkasan yang enak dibaca.</p>
+          <p class="harga-mulai">Mulai Rp100.000</p>
+          <button type="button" data-pilih-layanan="rekap-laporan">Pilih layanan ini</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="harga">
+      <h2>Cara saya menghitung harga</h2>
+      <p class="sub">Biar adil buat dua-duanya, rumusnya saya buka di sini. Angka di form order pakai rumus yang sama persis.</p>
+      <div class="grid-kartu">
+        <article class="kartu">
+          <h3>Per 100 baris</h3>
+          <p>Harga dasar dihitung per 100 baris data, dengan harga minimum per layanan seperti di kartu di atas.</p>
+        </article>
+        <article class="kartu">
+          <h3>Diskon volume</h3>
+          <p>500 baris ke atas diskon 5%, 1.000 baris 10%, 2.000 baris 15%, 5.000 baris ke atas 20%.</p>
+        </article>
+        <article class="kartu">
+          <h3>Tenggat</h3>
+          <p>Santai harga normal. Normal +15%, cepat 1-2 hari +40%, kilat hari ini juga +80%.</p>
+        </article>
+      </div>
+      <p class="catatan">Estimasi ini perkiraan awal. Harga final saya konfirmasi setelah lihat contoh datanya, sebelum mulai kerja.</p>
+    </section>
+
+    <section id="cara-kerja">
+      <h2>Cara kerjanya</h2>
+      <ol class="langkah">
+        <li><strong>Isi form di bawah.</strong> Estimasi harga langsung muncul, lalu pesan ordernya tinggal disalin atau dikirim.</li>
+        <li><strong>Kirim contoh data.</strong> Cukup beberapa baris dulu biar saya bisa konfirmasi harga final dan tenggatnya.</li>
+        <li><strong>Saya kerjakan.</strong> File asli tidak saya ubah, hasilnya selalu file baru yang rapi.</li>
+        <li><strong>Cek hasilnya.</strong> Kalau ada yang kelewat atau kurang pas, bilang saja, saya revisi.</li>
+      </ol>
+    </section>
+
+    <section id="order">
+      <h2>Form order &amp; estimasi harga</h2>
+      <p class="sub">Form ini tidak mengirim apa-apa ke server. Isiannya cuma dipakai buat menghitung estimasi dan menyusun pesan order yang bisa kamu salin.</p>
+
+      <form id="form-order" novalidate>
+        <label>
+          Nama kamu
+          <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" autocomplete="name">
+        </label>
+        <label>
+          Nomor WA atau email
+          <input type="text" id="kontak" name="kontak" placeholder="Contoh: 081234567890" autocomplete="tel">
+        </label>
+        <label>
+          Layanan
+          <select id="layanan" name="layanan">
+            <option value="">— pilih layanan —</option>
+            <option value="input-data">Input Data ke Excel / Sheets</option>
+            <option value="rapikan-excel">Merapikan Excel / CSV Berantakan</option>
+            <option value="validasi-data">Cek &amp; Validasi Data</option>
+            <option value="rekap-laporan">Rekap &amp; Laporan Bulanan</option>
+          </select>
+        </label>
+        <label>
+          Perkiraan jumlah baris data
+          <input type="number" id="jumlah-baris" name="jumlahBaris" min="1" max="100000" placeholder="Contoh: 500">
+        </label>
+        <label>
+          Tenggat
+          <select id="tenggat" name="tenggat">
+            <option value="santai">Santai (5-7 hari)</option>
+            <option value="normal">Normal (3-4 hari)</option>
+            <option value="cepat">Cepat (1-2 hari)</option>
+            <option value="kilat">Kilat (hari ini juga)</option>
+          </select>
+        </label>
+        <label>
+          Catatan (boleh kosong)
+          <textarea id="catatan" name="catatan" rows="3" maxlength="500" placeholder="Contoh: datanya dari foto struk, kolomnya nama + jumlah + tanggal"></textarea>
+        </label>
+
+        <div id="estimasi" class="estimasi" aria-live="polite">
+          <p>Isi layanan dan jumlah baris, estimasinya muncul di sini.</p>
+        </div>
+        <ul id="daftar-error" class="daftar-error"></ul>
+
+        <button type="submit" class="tombol">Buat Pesan Order</button>
+      </form>
+
+      <div id="hasil-pesan" class="hasil-pesan" hidden>
+        <h3>Pesan order kamu</h3>
+        <textarea id="teks-pesan" rows="9" readonly></textarea>
+        <div class="hero-aksi">
+          <button type="button" id="salin-pesan" class="tombol">Salin Pesan</button>
+          <span id="status-salin" aria-live="polite"></span>
+        </div>
+        <p class="catatan">Tinggal tempel pesan ini ke WhatsApp atau email saya. Nomor tujuan sengaja tidak saya tulis di halaman contoh ini.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Sering ditanyakan</h2>
+      <div class="faq">
+        <button type="button" class="faq-tanya" aria-expanded="false">File saya aman nggak?</button>
+        <div class="faq-jawab" hidden>
+          <p>File asli tidak saya ubah dan tidak saya sebar. Hasil kerja selalu file baru, dan setelah selesai file contoh dari kamu saya hapus kalau kamu minta.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button type="button" class="faq-tanya" aria-expanded="false">Harga di form itu harga final?</button>
+        <div class="faq-jawab" hidden>
+          <p>Itu estimasi awal biar kamu punya gambaran. Harga final saya konfirmasi setelah lihat contoh datanya, sebelum mulai kerja, jadi tidak ada biaya kejutan.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button type="button" class="faq-tanya" aria-expanded="false">Datanya lebih dari 100.000 baris gimana?</button>
+        <div class="faq-jawab" hidden>
+          <p>Tulis saja di catatan form. Data sebesar itu lebih adil dihitung manual, biasanya justru lebih murah per barisnya.</p>
+        </div>
+      </div>
+      <div class="faq">
+        <button type="button" class="faq-tanya" aria-expanded="false">Bisa revisi?</button>
+        <div class="faq-jawab" hidden>
+          <p>Bisa. Kalau ada baris yang kelewat atau formatnya kurang sesuai kesepakatan awal, saya perbaiki tanpa biaya tambahan.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dibuat oleh Muhammad Aditiya Fieri Gunawan. Halaman ini contoh landing page jasa admin &amp; data, harga bisa diubah di <code>kalkulasi.js</code>.</p>
+  </footer>
+
+  <script src="kalkulasi.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
