@@ -99,6 +99,17 @@ python3 -m http.server 8000
 Harga dihitung terbuka: per 100 baris dengan harga minimum per layanan, diskon volume 5-20% buat 500 baris ke atas, pengali tenggat sampai +80% buat yang kilat. Formnya nggak ngirim data ke server, cuma nyusun pesan order yang bisa disalin ke WhatsApp/email.
 Tes otomatis: `node landing-jasa-admin/test_kalkulasi.js` (8 tes)
 
+## 8. Rekap Absensi Karyawan (`rekap-absensi/`)
+
+Saya bikin ini karena rekap absensi manual itu makan waktu: ngecek siapa telat, siapa lembur, siapa izin, satu-satu. Alat ini baca CSV absensi harian, terus jadi rekap per karyawan: hadir/izin/sakit/cuti/alfa, total telat (dengan toleransi 15 menit), pulang cepat, lembur, total jam kerja, sama rata-rata jam masuk.
+
+```bash
+python3 rekap-absensi/cli.py rekap-absensi/sample-absensi.csv
+```
+
+Baris yang bermasalah saya pisahkan ke laporan error, bukan saya buang diam-diam: duplikat nama+tanggal, jam pulang sebelum jam masuk, tanggal nggak masuk akal, jam kosong padahal hadir. Tanggal boleh `2026-12-01` atau `01/12/2026`, jam boleh `08:05` atau `8.05`.
+Tes otomatis: `python3 rekap-absensi/test_absensi.py` (18 tes)
+
 ---
 
 Saya yang bikin semua ini: Muhammad Aditiya Fieri Gunawan.
