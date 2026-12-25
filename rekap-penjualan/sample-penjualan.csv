@@ -1,0 +1,14 @@
+tanggal,produk,kategori,qty,harga_satuan,diskon_persen
+2026-12-01,Kopi Arabika 200g,Minuman,3,85000,0
+2026-12-01,Teh Melati 100g,Minuman,5,32000,10
+02/12/2026,Kopi Arabika 200g,Minuman,2,85000,0
+2026-12-03,Keripik Singkong,Makanan,10,15000,0
+2026-12-03,Sambal Botol 250ml,Makanan,4,28000,5
+2026-12-05,Kopi Robusta 200g,Minuman,6,65000,0
+2026-12-07,Keripik Singkong,Makanan,8,15000,0
+2026-12-10,Madu Murni 500ml,Minuman,2,120000,15
+2026-12-12,Sambal Botol 250ml,Makanan,6,28000,0
+2026-12-15,Kopi Arabika 200g,Minuman,4,85000,10
+2026-13-40,Produk Tanggal Salah,Makanan,1,10000,0
+2026-12-16,Qty Salah,Makanan,0,10000,0
+2026-12-17,,Makanan,2,10000,0
