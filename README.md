@@ -110,6 +110,18 @@ python3 rekap-absensi/cli.py rekap-absensi/sample-absensi.csv
 Baris yang bermasalah saya pisahkan ke laporan error, bukan saya buang diam-diam: duplikat nama+tanggal, jam pulang sebelum jam masuk, tanggal nggak masuk akal, jam kosong padahal hadir. Tanggal boleh `2026-12-01` atau `01/12/2026`, jam boleh `08:05` atau `8.05`.
 Tes otomatis: `python3 rekap-absensi/test_absensi.py` (18 tes)
 
+## 9. Rekap Penjualan (`rekap-penjualan/`)
+
+Saya bikin ini buat admin toko / UMKM yang tiap akhir bulan rekap penjualan manual dari CSV: omzet berapa, produk apa yang paling laku, kategori mana yang paling gede. Alat ini baca CSV penjualan, terus hitung total transaksi, qty, omzet setelah diskon, rata-rata per transaksi, rekap per kategori/produk/bulan, sama produk terlaris dari sisi omzet dan qty.
+
+```bash
+python3 rekap-penjualan/cli.py rekap-penjualan/sample-penjualan.csv --md laporan.md --csv rekap-kategori.csv
+```
+
+Tanggal boleh `2026-12-01` atau `02/12/2026`, angka boleh `85.000` atau `Rp85.000`, pemisah titik koma Excel Indonesia kedeteksi otomatis. Baris bermasalah (tanggal salah, qty 0, produk kosong) saya laporkan pakai nomor barisnya dan nggak ikut dihitung, bukan dibuang diam-diam.
+Hasil contoh: 10 transaksi valid, 3 baris bermasalah, omzet Rp2.013.400.
+Tes otomatis: `python3 rekap-penjualan/test_penjualan.py` (20 tes)
+
 ---
 
 Saya yang bikin semua ini: Muhammad Aditiya Fieri Gunawan.
